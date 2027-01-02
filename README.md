@@ -51,6 +51,7 @@ A checagem ajuda, mas não é infalível.
 
 - Visual novo: **Carton** com tema de mar, **Horse** com tema velho-oeste
 - Cenários e ícones animados; o Horse carrega com um tambor de revólver
+- Visual AQUARIUS (1.6): fundos com vidro e luz, botões, ícones, chaves, listas e barras redesenhados, revólver muito mais detalhado
 - Tela de abertura: no Carton, a gota cai no mar com respingos; no Horse, o revólver abre o tambor, derruba as cápsulas usadas, recebe balas novas, gira na mão, atira e a câmera revela o ícone, com som (dá para desligar). Um clique pula
 - Preset **Experimental**: corta o máximo possível (fica bem feio)
 - Efeitos ligados de fábrica; desligue só em PC fraco (configurações avançadas ou Extras)
